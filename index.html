@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Form</title>
+</head>
+<body>
+    <form>
+    <label for="name">Name: </label>
+    <input type="text" id="name" name="Name" placeholder="Your full name" required><br><br><br>
+    <label for="email">Email: </label>
+    <input type="email" id="email" name="Email" placeholder="Example@gmail.com" required><br><br>
+    <label for="password">Password: </label>
+    <input type="password" id="password" name="password" placeholder="" required><br><br>
+    <label for="age">Age: </label>
+    <input type="number" id="age" name="age" min="10" max="120" maxlength="2" required><br><br>
+    <label for="date"> Birth Date: </label>
+    <input type="date" id="Bdate" name="Bdate" required><br><br>
+    <label for="color">Favourite Color: </label>
+    <input type="color" id="color" name="color" required><br><br>
+    <label for="sound">Favourite Sound</label>
+    <input type="range" id="sound" name="sound" min="0" max="100"><br><br>
+    <label for="Photo">Profile Photo: </label>
+    <input type="file" id="Photo" name="Photo" required> <br><br>
+    <label> Gender: </label> <br>
+    <input type="radio" id="male" name="male" value="male">
+    <label for="male"> Male </label> <br>
+    <input type="radio" id="female" name="female" value="female">
+    <label for="female"> Female </label> <br>
+    <label for="checkbox"> Interests:  </label> <br>
+    <input type="checkbox" id="sports" name="sports" >
+    <label for="sports"> Sports </label><br>
+    <input type="checkbox" id="Reading" name="reading">
+    <label for="reading"> Reading Books </label> <br><br>
+    <label for="level"> Your academic level: </label>
+    <select id="level" name="level">
+        <option value=""> --choice--</option>
+        <option value="lycée"> High School </option>
+        <option value="Bachelor"> Bachelor </option>
+        <option value="Master"> Master </option>
+    </select> <br> <br>
+    <label for="motivation"> Why are you interested in our services: </label> <br>
+    <textarea id="motivation" name="motivation" rows="7" cols="60" placeholder= "Explain more here ..." required> </textarea> <br><br>
+    <button type="submit"> Inscript </button>
+    <button type="reset"> Reset </button>
+    </form>
+    <h2>Image</h2>
+    <figure>
+        <img src="Images\Picture.webp" alt="beautiful view">
+        <figcaption>Example of Profile Photo </figcaption>
+    </figure>
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="Media\reliable-safe-327618.mp3" alt="beautiful sound" type="audio/mpeg">
+    </audio>
+    <h2> Video MP4</h2>
+    <video width="350" height="200" controls>
+        <source src="Media\14192082_1920_1080_25fps.mp4" alt="Train station" type="video/mp4">
+    </video>
+    <h2>List of interests</h2>
+  <table border="2">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Level</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Hiba</td>
+        <td>Hibamsd@gmail.com</td>
+        <td>Bachelor</td>
+      </tr>
+      <tr>
+        <td>Hossem</td>
+        <td>Hossem24@mail.com</td>
+        <td>Master</td>
+      </tr>
+      <tr>
+        <td>Yahia</td>
+        <td> Yahiakh@gmail.com</td>
+        <td> High School </td>
+      </tr>
+      </tbody>
+    </tbody>
+  </table>
+
+</body>
+</html>
